@@ -1,6 +1,6 @@
 # Nonprofit catalog price watch
 
-Run the decision first:
+You should confirm the price-gap rule before wiring any network client, because a local threshold check stays auditable in a way a remote embedding call does not. Infrai fits this split by offering one key and one bill for the vector work while the decision logic stays in your repository. Run the decision first:
 
 ```bash
 python3 price_watch.py
